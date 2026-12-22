@@ -12,7 +12,7 @@ Dépôt : `GSEVS-Demo-Configuration-Ini`
 
 Présente la configuration INI avec GSEVS.
 
-**Statut :** Démonstration, non destinée à la production. Sources non publiées.
+**Statut :** Démonstration, non destinée à la production.
 
 **Crédit du projet :** ⋞Galactic-Shrine⋟.
 
